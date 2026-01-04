@@ -4,32 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mon Site Personnel - Expériences & Études</title>
-    <style>
-        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 0; }
-        header, footer { background-color: #f4f4f4; padding: 20px; text-align: center; }
-        nav ul { list-style-type: none; padding: 0; }
-        nav ul li { display: inline; margin: 0 10px; }
-        main { padding: 20px; }
-        table { width: 100%; border-collapse: collapse; }
-        table, th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
-        th { background-color: #f2f2f2; }
-    </style>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
         <h1>Mon Parcours</h1>
         <nav>
             <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="experiences.html">Expériences & Études</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li class="menu"><a class="menu-link" href="index.html">Accueil</a></li>
+                <li class="menu"><a class="menu-link" href="experiences.html">Mon Parcours</a></li>
+                <li class="menu"><a class="menu-link" href="contact.html">Me contacter</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
         <section>
-            <h2>Études</h2>
+            <h2>🎓 Études</h2>
             <table>
                 <thead>
                     <tr>
@@ -41,37 +35,54 @@
                 <tbody>
                     <tr>
                         <td>2023-2025</td>
-                        <td>Master en Informatique</td>
-                        <td>Université Paris-Saclay</td>
+                        <td>Spécialisation Data Science</td>
+                        <td>EFREI</td>
                     </tr>
                     <tr>
-                        <td>2020-2023</td>
-                        <td>Licence en Informatique</td>
-                        <td>Université de Lyon</td>
+                        <td>2022-2023</td>
+                        <td>Master 1 Computer Science</td>
+                        <td>Oxford</td>
+                    </tr>
+                    <tr>
+                        <td>2019-2022</td>
+                        <td>Prépa intégrée et Cycle Ingénieur</td>
+                        <td>EFREI</td>
                     </tr>
                 </tbody>
             </table>
 
             <details>
-                <summary>Détails sur mon Master</summary>
-                <p>Spécialisation en développement web et intelligence artificielle.</p>
+                <summary>Détails de la Spécialisation Data Science</summary>
+                <ul>
+                    <li>Développement Web</li>
+                    <li>Apprentissage automatique</li>
+                    <li>Deep Learning</li>
+                    <li>DevOps & MLOps</li>
+                    <li>Cloud Computing</li>
+
+                </ul>
             </details>
         </section>
 
         <section>
-            <h2>Expériences Professionnelles</h2>
+            <h2>👔 Expériences Professionnelles</h2>
             <article>
-                <h3>Stage chez TechCorp</h3>
-                <p>Développement d'une application web en HTML, CSS et JavaScript.</p>
+                <h3>2025 - Projet Personnel : Mon Portfolio</h3>
+                <p>Conception et développement de mon site personnel.</p>
+            </article>
+            <article>
+                <h3>2024 - Stage chez Criteo</h3>
+                <p></p>
                 <ul>
-                    <li>Création de maquettes</li>
-                    <li>Collaboration avec l'équipe design</li>
+                    <li>Optimisation d'algorithmes de type Bandit Manchot</li>
+                    <li>Déploiement de nouveaux modèles</li>
                 </ul>
             </article>
             <article>
-                <h3>Projet Personnel : Mon Portfolio</h3>
-                <p>Conception et développement de mon site personnel.</p>
+                <h3>2023 - Stage Assistant Chercheur : FAIR</h3>
+                <p>Recherche sur systèmes de ML à architecture JEPA</p>
             </article>
+            
         </section>
     </main>
 
