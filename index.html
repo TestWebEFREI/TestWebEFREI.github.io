@@ -4,23 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mon Site Personnel - Accueil</title>
-    <style>
-        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 0; }
-        header, footer { background-color: #f4f4f4; padding: 20px; text-align: center; }
-        nav ul { list-style-type: none; padding: 0; }
-        nav ul li { display: inline; margin: 0 10px; }
-        main { padding: 20px; }
-        img { max-width: 200px; border-radius: 50%; }
-    </style>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
-        <h1>Mon Site Personnel</h1>
+        <h1>Mon Site Personnel !</h1>
         <nav>
             <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="experiences.html">Expériences & Études</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li class="menu"><a class="menu-link" href="index.html">Accueil</a></li>
+                <li class="menu"><a class="menu-link" href="experiences.html">Mon Parcours</a></li>
+                <li class="menu"><a class="menu-link" href="contact.html">Me contacter</a></li>
             </ul>
         </nav>
     </header>
@@ -28,7 +24,9 @@
     <main>
         <section>
             <h2>À propos de moi</h2>
-            <img src="https://via.placeholder.com/200" alt="Photo de profil">
+            <div class="profile_picture">
+                <img c src="profile_picture.jpg" alt="Photo de profil">
+            </div>
             <p>Bonjour ! Je m'appelle [Votre Prénom], et je suis un(e) étudiant(e) passionné(e) par le développement web et les nouvelles technologies.</p>
             <blockquote>
                 <p>"La technologie ne résout pas les problèmes humains, mais elle nous donne des outils pour les affronter."</p>
@@ -38,17 +36,30 @@
         <section>
             <h2>Mes Compétences</h2>
             <h3>Langages et outils :</h3>
-            <ul>
-                <li>HTML5</li>
-                <li>CSS3</li>
-                <li>JavaScript</li>
-            </ul>
-            <h3>Exemple de code :</h3>
+            <div class="skills">
+                <div class="skillsSet">
+                    <h3>🖥️Web</h3>
+                    <span>🌐 HTML5</span>
+                    <span>💄CSS3</span>
+                    <span>⚡JavaScript</span>
+                    <span>🏴‍☠️Hacking</span>
+                </div>
+                <div class="skillsSet">
+                    <h3>🤖 Data & ML</h3>
+                    <span>🐍Python</span>
+                    <span>🔥Pytorch</span>
+                    <span>🌬️ Airflow</span>
+                    <span>🐘 PostgreSQL</span>
+                </div>
+            </div>
+            <h3>Attention tremblement de terre !</h3>
+            <p  class="it">(Copier ce code dans la console du navigateur)</p>
             <pre>
-function salut(nom) {
-    return "Bonjour, " + nom + " !";
-}
-console.log(salut("Monde"));
+// Code "Tremblement de terre"
+setInterval(() => {
+    document.body.style.marginLeft = `${Math.random() * 20 - 10}px`;
+    document.body.style.marginTop = `${Math.random() * 20 - 10}px`;
+}, 100);
             </pre>
         </section>
     </main>

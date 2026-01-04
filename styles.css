@@ -1,0 +1,163 @@
+/*I. Attribuer des couleurs aux différentes parties de la page HTML*/
+
+body {
+    background-color: rgb(231, 231, 231);
+}
+
+div {
+    background-color: rgb(255, 255, 255);
+}
+section {
+    background-color: rgb(255, 255, 255);
+}
+
+section {
+    border-radius: 10px;
+    padding: 5px;
+    margin: 10px;
+    width: auto;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    color: rgb(255, 255, 255);
+}
+
+
+header {
+    background-color: rgb(9, 141, 15);
+}
+
+/*font*/
+/*https://fonts.google.com/selection/embed*/
+
+header, h1, h2, h3, h4, h5, h6, section, li, p, a, .outfit-typo {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/*II. Centrer tous les éléments*/
+
+footer {
+    position: relative;
+    bottom: 1px;
+}
+
+header, h1, h2, h3, h4, h5, h6, section, li, p {
+    position: static; /*valeur par défaut de tous les éléments*/
+    display: block; /* peut être retiré car c'est la valeur par défaut de la plupart des el sélectionnés*/
+    /* left: 50%; */
+    text-align: center;
+}
+
+ul {
+    /* list-style-position: inside; Optionnel : pour éviter que les puces dépassent */
+    padding-left: 0; /*Optionnel : pour supprimer le padding par défaut de 40px !*/
+}
+
+li {
+    list-style-type: none;
+}
+
+/*II.a.centrer le tableau*/
+
+table, th, td {
+    margin-left: auto;
+    margin-right: auto;
+    border-collapse: collapse; /*une seule bordure*/
+    border: 1px dashed black;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+/*II.b.Centrer le formulaire*/
+
+label {
+    display: block;
+}
+
+button {
+    display: block;
+    margin: auto; /* ajuste automatiquement les marges du button*/
+}
+
+/* Nous verrons ensuite une méthode plus pratique pour centrer les éléments*/
+
+/*III. La barre de navigation*/
+
+body {
+    margin: 0; /*nécessaire d'aller débugguer dans le navigateur pour voir la valeur par défaut*/
+}
+
+header {
+    width: 100%;
+    padding: 4px;
+    margin-bottom: 1em;
+}
+
+.menu {
+    display: inline; /*Menu en ligne*/
+}
+
+.menu-link {
+    color: #ffffff; /* Couleur par défaut des liens */
+    text-decoration: none; /* Optionnel : supprime le soulignement */
+    margin: 0.5em;
+}
+
+.menu-link:hover {
+    color: blue; /* Couleur lorsque la souris est dessus */
+    text-decoration: underline; /* Optionnel : ajoute un soulignement */
+}
+
+
+/*IV. Image*/
+
+img {
+    width: 100%; /*réduire la taille de l'image*/
+    height: auto;
+}
+
+.profile_picture {
+    height: 100px;
+    width: 100px;
+    overflow: hidden; /*gérer le dépassement : https://developer.mozilla.org/fr/docs/Web/CSS/Guides/Display/Flow_layout_and_overflow*/
+    border-radius: 50%; /*permet de faire un rond*/
+    display: inline-block; /*permet de centrer simplement*/
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/*V. Compétences*/
+
+span {
+    background-color: rgb(94, 94, 87);
+    padding: 4px;
+    border-radius: 5px;
+    color: white;
+    white-space: nowrap;
+    margin: 0.5em;
+    display: inline-block;
+}
+
+.skillsSet {
+    padding: 4px;
+    margin: 20px;
+    width: 40%; /*tenir compte du margin ! */
+    border-radius: 5px;
+    background-color: beige;
+    display: inline-block;
+}
+
+.skills {
+    display: inline-block;
+}
+
+/*Bout de code*/
+.it {
+    font-style: italic;
+}
+
+
+
